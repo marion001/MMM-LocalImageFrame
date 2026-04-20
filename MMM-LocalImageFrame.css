@@ -1,0 +1,41 @@
+.MMM-LocalImageFrame {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* position: relative; */
+    /* z-index: 0; */
+}
+
+/* KHUNG */
+.frame-wrapper {
+    width: 320px;
+    display: inline-block;
+    padding: 6px;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.25);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    overflow: hidden;
+    position: relative;
+    z-index: 0;
+}
+
+/* ẢNH */
+.frame-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    opacity: 1;
+    filter: blur(0px);
+    transition: opacity 1.2s ease-in-out,
+                filter 1.2s ease-in-out,
+                transform 1.2s ease-in-out;
+    will-change: opacity, filter, transform;
+}
+
+/* ẢNH CŨ */
+.frame-image.fade-out {
+    opacity: 0;
+    filter: blur(14px);
+    transform: scale(1.05);
+}
